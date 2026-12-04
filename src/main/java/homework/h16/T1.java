@@ -1,53 +1,34 @@
 package homework.h13;
 
-import static org.assertj.core.api.Assertions.assertThat;
+import java.util.Arrays;
 
-import org.junit.jupiter.api.Test;
+public class FloodFill {
 
-class FloodFillTest {
+    public int[][] floodFill(int[][] image, int sr, int sc, int color) {
+        int original = image[sr][sc];
+        if (original != color) {
+            fill(image, sr, sc, original, color);
+        }
+        return image;
+    }
 
-    private final FloodFill solution = new FloodFill();
+    private void fill(int[][] image, int row, int col, int original, int color) {
+        if (row < 0 || row >= image.length || col < 0 || col >= image[0].length) {
+            return;
+        }
+        if (image[row][col] != original) {
+            return;
+        }
+        image[row][col] = color;
+        fill(image, row + 1, col, original, color);
+        fill(image, row - 1, col, original, color);
+        fill(image, row, col + 1, original, color);
+        fill(image, row, col - 1, original, color);
+    }
 
-    @Test
-    void shouldFillConnectedPixelsFromExample1() {
+    public static void main(String[] args) {
         int[][] image = {{1, 1, 1}, {1, 1, 0}, {1, 0, 1}};
-
-        int[][] result = solution.floodFill(image, 1, 1, 2);
-
-        assertThat(result).isDeepEqualTo(new int[][] {{2, 2, 2}, {2, 2, 0}, {2, 0, 1}});
-    }
-
-    @Test
-    void shouldKeepImageWhenColorIsSameFromExample2() {
-        int[][] image = {{0, 0, 0}, {0, 0, 0}};
-
-        int[][] result = solution.floodFill(image, 0, 0, 0);
-
-        assertThat(result).isDeepEqualTo(new int[][] {{0, 0, 0}, {0, 0, 0}});
-    }
-
-    @Test
-    void shouldFillSinglePixel() {
-        int[][] result = solution.floodFill(new int[][] {{0}}, 0, 0, 65535);
-
-        assertThat(result).isDeepEqualTo(new int[][] {{65535}});
-    }
-
-    @Test
-    void shouldFillWholeImageOfMaximumSizeFromLastCorner() {
-        int[][] result = solution.floodFill(new int[50][50], 49, 49, 1);
-
-        assertThat(result)
-                .hasDimensions(50, 50)
-                .allSatisfy(row -> assertThat(row).containsOnly(1));
-    }
-
-    @Test
-    void shouldNotFillDiagonalPixels() {
-        int[][] image = {{1, 0}, {0, 1}};
-
-        int[][] result = solution.floodFill(image, 0, 0, 2);
-
-        assertThat(result).isDeepEqualTo(new int[][] {{2, 0}, {0, 1}});
+        int[][] result = new FloodFill().floodFill(image, 1, 1, 2);
+        System.out.println(Arrays.deepToString(result));
     }
 }
