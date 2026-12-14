@@ -1,7 +1,7 @@
 import java.util.ArrayDeque;
 import java.util.Deque;
 
-class MyQueue {
+class Т2 {
     private final Deque<Integer> in = new ArrayDeque<>();
     private final Deque<Integer> out = new ArrayDeque<>();
 
