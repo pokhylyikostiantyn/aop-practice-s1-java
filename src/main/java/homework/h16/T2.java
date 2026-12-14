@@ -1,8 +1,9 @@
-package homework.h13;
+package homework.h16;
 
 import java.util.Arrays;
 
-public class FloodFill {
+// https://leetcode.com/problems/find-the-town-judge/description/
+public class T2 {
 
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {
         int original = image[sr][sc];
@@ -28,7 +29,7 @@ public class FloodFill {
 
     public static void main(String[] args) {
         int[][] image = {{1, 1, 1}, {1, 1, 0}, {1, 0, 1}};
-        int[][] result = new FloodFill().floodFill(image, 1, 1, 2);
+        int[][] result = new T1().floodFill(image, 1, 1, 2);
         System.out.println(Arrays.deepToString(result));
     }
 }
