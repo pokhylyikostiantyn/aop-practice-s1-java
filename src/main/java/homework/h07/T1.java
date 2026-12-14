@@ -2,7 +2,7 @@ package homework.h07;
 
 import java.util.ArrayList;
 import java.util.List;
-
+// https://leetcode.com/problems/fizz-buzz/description/
 public class T1 {
   public List<String> fizzBuzz(int n) {
     List<String> answer = new ArrayList<>();
