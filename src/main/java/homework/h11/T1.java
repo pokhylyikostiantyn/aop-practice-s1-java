@@ -1,5 +1,5 @@
 package homework.h11;
-
+// https://leetcode.com/problems/missing-number/description/
 public class T1 {
   public int missingNumber(int[] nums) {
     int n = nums.length;
