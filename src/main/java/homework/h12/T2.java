@@ -1,5 +1,6 @@
 package homework.h12;
 
+// https://leetcode.com
 public class T2 {
     private static final int MAX_VALUE = 1000;
 
@@ -19,13 +20,13 @@ public class T2 {
             }
         }
 
-        for (int n = 0; n <= MAX_VALUE; n++) {
-            while (count[n] > 0) {
-                result[index++] = n;
-                count[n]--;
+        for (int i = 0; i <= MAX_VALUE; i++) {
+            while (count[i] > 0) {
+                result[index++] = i;
+                count[i]--;
             }
         }
 
         return result;
-
-
+    }
+}
