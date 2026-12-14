@@ -1,4 +1,7 @@
-class Solution {
+package homework.h13;
+
+// https://leetcode.com/problems/first-bad-version/description/
+public class T2 {
     public int maximumCount(int[] nums) {
         int negCount = lowerBound(nums, 0);
         int posCount = nums.length - lowerBound(nums, 1);
@@ -20,4 +23,3 @@ class Solution {
         return left;
     }
 }
-
