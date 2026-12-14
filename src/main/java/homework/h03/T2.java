@@ -1,6 +1,6 @@
 package homework.h03;
 
-public class T2 {
+public class T1 {
   public int differenceOfSums(int n, int m) {
     int total = n * (n + 1) / 2;
     int k = n / m;
