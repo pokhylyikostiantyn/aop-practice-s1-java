@@ -1,5 +1,5 @@
 package homework.h05;
-
+// https://leetcode.com/problems/maximum-product-difference-between-two-pairs/description/
 public class T1 {
   public int maxProductDifference(int[] nums) {
     int max1 = 0, max2 = 0;
