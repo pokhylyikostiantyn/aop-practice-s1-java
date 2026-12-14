@@ -1,7 +1,7 @@
 package homework.h10;
 
-// https://leetcode.com/problems/reverse-string/
-public class T2 { {
+// https://leetcode.com/problems/reverse-string/description/
+public class T2 {
   public void reverseString(char[] s) {
     int left = 0;
     int right = s.length - 1;
