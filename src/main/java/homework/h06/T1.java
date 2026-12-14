@@ -1,10 +1,7 @@
 package homework.h06;
 
-// base
-// https://leetcode.com/problems/reverse-words-in-a-string-iii/
-public class T1 {}
-
-class Solution {
+// https://leetcode.com/problems/valid-anagram/description/
+public class T1 {
   public boolean isAnagram(String s, String t) {
     if (s.length() != t.length()) {
       return false;
