@@ -1,6 +1,6 @@
 package homework.h12;
 
-public class Solution {
+public class T1 {
     public int heightChecker(int[] heights) {
         int[] count = new int[101];
         for (int h : heights) {

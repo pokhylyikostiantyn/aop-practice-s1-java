@@ -1,6 +1,6 @@
 package homework.h12;
 
-public class Solution {
+public class T2 {
     private static final int MAX_VALUE = 1000;
 
     public int[] relativeSortArray(int[] arr1, int[] arr2) {
