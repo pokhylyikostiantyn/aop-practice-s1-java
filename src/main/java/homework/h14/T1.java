@@ -1,7 +1,8 @@
+package homework.h14;
 
-
-class Solution {
-    String removeDuplicates(String s) {
+// https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/description/
+public class T1 {
+    public String removeDuplicates(String s) {
         StringBuilder sb = new StringBuilder();
         for (char c : s.toCharArray()) {
             int n = sb.length();

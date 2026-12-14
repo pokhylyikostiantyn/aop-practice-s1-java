@@ -1,34 +1,17 @@
-package homework.h13;
+package homework.h14;
 
-import java.util.Arrays;
-
-public class FloodFill {
-
-    public int[][] floodFill(int[][] image, int sr, int sc, int color) {
-        int original = image[sr][sc];
-        if (original != color) {
-            fill(image, sr, sc, original, color);
+// https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/description/
+public class T1 {
+    public String removeDuplicates(String s) {
+        StringBuilder sb = new StringBuilder();
+        for (char c : s.toCharArray()) {
+            int n = sb.length();
+            if (n > 0 && sb.charAt(n - 1) == c) {
+                sb.deleteCharAt(n - 1);
+            } else {
+                sb.append(c);
+            }
         }
-        return image;
-    }
-
-    private void fill(int[][] image, int row, int col, int original, int color) {
-        if (row < 0 || row >= image.length || col < 0 || col >= image[0].length) {
-            return;
-        }
-        if (image[row][col] != original) {
-            return;
-        }
-        image[row][col] = color;
-        fill(image, row + 1, col, original, color);
-        fill(image, row - 1, col, original, color);
-        fill(image, row, col + 1, original, color);
-        fill(image, row, col - 1, original, color);
-    }
-
-    public static void main(String[] args) {
-        int[][] image = {{1, 1, 1}, {1, 1, 0}, {1, 0, 1}};
-        int[][] result = new FloodFill().floodFill(image, 1, 1, 2);
-        System.out.println(Arrays.deepToString(result));
+        return sb.toString();
     }
 }
