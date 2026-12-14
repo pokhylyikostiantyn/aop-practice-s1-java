@@ -1,6 +1,6 @@
-/* The isBadVersion API is defined in the parent class VersionControl.
-      boolean isBadVersion(int version); */
-package homework.h13
+package homework.h13;
+
+// https://leetcode.com
 public class T1 extends VersionControl {
     public int firstBadVersion(int n) {
         int left = 1;
@@ -17,4 +17,12 @@ public class T1 extends VersionControl {
         return left;
     }
 }
+
+class VersionControl {
+    boolean isBadVersion(int version) {
+        return false;
+    }
+}
+
+
 
