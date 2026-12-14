@@ -16,4 +16,3 @@ public class T1 {
     return (double) (sum - min - max) / (salary.length - 2);
   }
 }
-

@@ -1,5 +1,6 @@
 package homework.h11;
-//https://leetcode.com/problems/majority-element/description/
+
+// https://leetcode.com/problems/majority-element/description/
 public class T2 {
   public int majorityElement(int[] nums) {
     int candidate = nums[0];

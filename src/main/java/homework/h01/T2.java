@@ -1,4 +1,5 @@
 package homework.h01;
+
 // https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/description/
 public class T2 {
   public int countOdds(int low, int high) {
