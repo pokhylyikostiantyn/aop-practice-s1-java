@@ -17,4 +17,3 @@ public class T2 {
         return num1 - num2;
     }
 }
-
